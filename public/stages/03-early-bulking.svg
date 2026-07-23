@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9edee"/><stop offset="1" stop-color="#f4efcf"/></linearGradient><linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b17950"/><stop offset="1" stop-color="#70432e"/></linearGradient></defs>
+<rect width="1200" height="650" fill="url(#sky)"/><circle cx="1040" cy="110" r="58" fill="#f2c75d" opacity=".85"/>
+<path d="M0 310 C200 265 360 335 560 300 C760 265 960 325 1200 285 L1200 650 L0 650Z" fill="url(#soil)"/>
+<path d="M70 297 C270 250 440 323 640 290 C835 258 1010 315 1180 283" fill="none" stroke="#477041" stroke-width="18" stroke-linecap="round"/>
+<ellipse cx="140" cy="175" rx="31" ry="18" transform="rotate(-18 140 175)" fill="#4e7d43"/><ellipse cx="195" cy="155" rx="31" ry="18" transform="rotate(-6 195 155)" fill="#4e7d43"/><ellipse cx="250" cy="135" rx="31" ry="18" transform="rotate(6 250 135)" fill="#4e7d43"/><ellipse cx="305" cy="175" rx="31" ry="18" transform="rotate(18 305 175)" fill="#4e7d43"/><ellipse cx="360" cy="155" rx="31" ry="18" transform="rotate(-18 360 155)" fill="#4e7d43"/><ellipse cx="415" cy="135" rx="31" ry="18" transform="rotate(-6 415 135)" fill="#4e7d43"/><ellipse cx="470" cy="175" rx="31" ry="18" transform="rotate(6 470 175)" fill="#4e7d43"/>
+<g opacity=".95"><ellipse cx="280" cy="400" rx="24" ry="51" transform="rotate(-12 280 400)" fill="#c87355" stroke="#8c4d3b" stroke-width="4"/><ellipse cx="350" cy="400" rx="24" ry="51" transform="rotate(-4 350 400)" fill="#c87355" stroke="#8c4d3b" stroke-width="4"/><ellipse cx="420" cy="400" rx="24" ry="51" transform="rotate(4 420 400)" fill="#c87355" stroke="#8c4d3b" stroke-width="4"/></g>
+<g stroke="#638344" stroke-width="8" stroke-linecap="round"><path d="M150 250 C180 300 215 330 255 388"/><path d="M210 250 C238 300 270 330 305 388"/><path d="M270 250 C296 300 325 330 355 388"/></g>
+<rect x="48" y="48" rx="20" width="430" height="76" fill="rgba(255,255,255,.82)"/>
+<text x="76" y="96" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#243725">Early bulking</text>
+</svg>
